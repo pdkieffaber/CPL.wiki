@@ -1,8 +1,6 @@
-# Welcome to the CPL wiki!
-
 # 🧠 Kieffaber Lab Central Hub
 
-Welcome to the lab’s central directory. Use this wiki to navigate all active and archived research projects, tools, and teaching resources.
+Welcome to the CPL central directory. Use this wiki to navigate all active and archived research projects, tools, and teaching resources.
 
 ## 🧪 Active Research Projects
 - [Cognitive Control Study](https://github.com/YourOrg/cognitive-control-study)
