@@ -1,3 +1,3 @@
-Dr. Paul D. Kieffaber
-Psychological Sciences & Neuroscience
+Dr. Paul D. Kieffaber - 
+Psychological Sciences & Neuroscience - 
 William & Mary
